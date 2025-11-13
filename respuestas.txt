@@ -1,0 +1,3 @@
+git init GomezGitComandos
+cd GomezGitComandos
+echo "Lucas Gomez Gimenez" README.md	
